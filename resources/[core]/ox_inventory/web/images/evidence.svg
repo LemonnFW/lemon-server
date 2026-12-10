@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- sealed evidence bag with a casing -->
+  <rect x="22" y="14" width="56" height="74" rx="4" fill="#e9eef2" stroke="#9aa6b2" stroke-width="2"/>
+  <rect x="22" y="14" width="56" height="12" fill="#c7271c"/>
+  <rect x="30" y="34" width="40" height="16" fill="#fff" stroke="#9aa6b2"/>
+  <path d="M33 40 H66" stroke="#22231f" stroke-width="2"/>
+  <rect x="44" y="58" width="10" height="22" rx="3" fill="#c9a80f" transform="rotate(20 49 69)"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- handcuffs -->
+  <circle cx="30" cy="58" r="18" fill="none" stroke="#9ca1a8" stroke-width="8"/>
+  <circle cx="70" cy="58" r="18" fill="none" stroke="#9ca1a8" stroke-width="8"/>
+  <rect x="42" y="30" width="16" height="8" rx="3" fill="#6b7078"/>
+  <path d="M38 34 Q50 24 62 34" stroke="#6b7078" stroke-width="4" fill="none"/>
+  <rect x="22" y="36" width="10" height="10" rx="2" fill="#6b7078"/>
+  <rect x="68" y="36" width="10" height="10" rx="2" fill="#6b7078"/>
+</svg>

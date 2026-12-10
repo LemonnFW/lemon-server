@@ -1,0 +1,108 @@
+// [LEMON PATCH] Outside the open inventory: the hotbar strip, item notifications and the drag preview.
+@use 'tokens' as *;
+
+// the hotbar: one ledger strip of five ruled cells, bottom centre
+.hotbar-container {
+  position: absolute;
+  bottom: 2vh;
+  // centred with auto margins: ox's slide-up transition owns `transform`
+  left: 0;
+  right: 0;
+  width: fit-content;
+  margin: 0 auto;
+  display: flex;
+  align-items: stretch;
+  background: var(--bone);
+  box-shadow: var(--paper-shadow);
+  border-left: 1px solid var(--bone-edge);
+  border-radius: 2px;
+}
+
+.hotbar-item-slot {
+  position: relative;
+  box-sizing: border-box;
+  width: $gridSize;
+  height: $gridSize;
+  border-right: 1px solid var(--bone-edge);
+  background-repeat: no-repeat;
+  background-position: center 42%;
+  background-size: 6vh;
+  image-rendering: -webkit-optimize-contrast;
+  color: var(--ink);
+}
+
+// item notifications: ledger cells with the action stamped across
+.item-notification-container {
+  display: flex;
+  overflow-x: scroll;
+  flex-wrap: nowrap;
+  gap: 0.6vh;
+  position: absolute;
+  bottom: 20vh;
+  left: 50%;
+  width: 100%;
+  margin-left: calc(50% - calc($gridSize / 2));
+  transform: translate(-50%);
+}
+
+.item-notification-item-box {
+  position: relative;
+  flex: none;
+  box-sizing: border-box;
+  width: $gridSize;
+  height: $gridSize;
+  background-color: var(--bone);
+  background-repeat: no-repeat;
+  background-position: center 42%;
+  background-size: 6vh;
+  box-shadow: var(--paper-shadow);
+  border-radius: 2px;
+  color: var(--ink);
+}
+
+.item-notification-action-box {
+  position: absolute;
+  left: 50%;
+  top: 38%;
+  transform: translate(-50%, -50%) rotate(-6deg);
+  padding: 0.2vh 0.7vh;
+  border: 0.25vh solid var(--verdant);
+  border-radius: 3px;
+  color: var(--verdant);
+  background: rgba(236, 232, 220, 0.75);
+  white-space: nowrap;
+
+  p {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 1.4vh;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  &[data-tone='out'] {
+    border-color: var(--alarm);
+    color: var(--alarm);
+  }
+}
+
+// the drag preview: the icon on a bone cell, slightly tilted
+.item-drag-preview {
+  width: 8vh;
+  height: 8vh;
+  z-index: 1;
+  position: fixed;
+  pointer-events: none;
+  top: 0;
+  left: 0;
+  background-color: var(--bone);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 6vh;
+  border-radius: 2px;
+  box-shadow: var(--paper-shadow);
+  image-rendering: -webkit-optimize-contrast;
+  will-change: transform;
+  backface-visibility: hidden;
+  rotate: 3deg;
+}

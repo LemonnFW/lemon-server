@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- a moulded card-slot sleeve with a tiny reader board inside -->
+  <path d="M18 36 h64 l-8 30 h-48 z" fill="#55574f" stroke="#22231f" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="30" y="44" width="40" height="6" rx="2" fill="#1f2120"/>
+  <rect x="38" y="56" width="24" height="7" rx="1" fill="#3a64b8"/>
+  <path d="M42 56 v-3 M48 56 v-3 M54 56 v-3 M60 56 v-3" stroke="#f3d33b" stroke-width="1.5"/>
+  <circle cx="74" cy="42" r="2.5" fill="#d9432f"/>
+</svg>

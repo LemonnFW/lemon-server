@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- saline bag and line -->
+  <path d="M30 14 H70 V58 Q70 66 62 66 H38 Q30 66 30 58 Z" fill="#cfe3ea"/>
+  <rect x="36" y="26" width="28" height="16" fill="#3a64b8"/>
+  <rect x="46" y="66" width="8" height="8" fill="#55574f"/>
+  <path d="M50 74 Q50 88 68 88" stroke="#7d7f76" stroke-width="3" fill="none"/>
+  <rect x="44" y="8" width="12" height="7" rx="2" fill="#55574f"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- defibrillator -->
+  <rect x="16" y="22" width="68" height="60" rx="10" fill="#e2b300"/>
+  <rect x="24" y="30" width="52" height="24" rx="4" fill="#2b2c28"/>
+  <path d="M28 44 H40 L44 34 L50 52 L54 42 H72" stroke="#3fae5a" stroke-width="3" fill="none"/>
+  <path d="M52 60 L44 72 H52 L48 82 L60 68 H52 L56 60 Z" fill="#c7271c"/>
+</svg>

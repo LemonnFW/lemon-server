@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- green beer bottle -->
+  <rect x="44" y="10" width="12" height="8" rx="2" fill="#c9a80f"/>
+  <path d="M45 18 L55 18 L56 34 Q66 40 66 52 L66 86 Q66 90 62 90 L38 90 Q34 90 34 86 L34 52 Q34 40 44 34 Z" fill="#3f7a3a"/>
+  <rect x="36" y="56" width="28" height="20" fill="#ece8dc"/>
+  <rect x="36" y="62" width="28" height="6" fill="#d9432f"/>
+</svg>

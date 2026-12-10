@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- gun cleaning kit -->
+  <rect x="12" y="34" width="76" height="42" rx="5" fill="#2b2c28"/>
+  <rect x="16" y="38" width="68" height="34" rx="3" fill="#55574f"/>
+  <rect x="22" y="44" width="56" height="4" rx="2" fill="#c9c3b1"/>
+  <rect x="22" y="52" width="40" height="3" rx="1.5" fill="#c9a80f"/>
+  <rect x="66" y="50" width="10" height="16" rx="2" fill="#c7271c"/>
+  <circle cx="30" cy="62" r="5" fill="#ece8dc"/>
+  <rect x="42" y="26" width="16" height="8" rx="2" fill="#2b2c28"/>
+</svg>

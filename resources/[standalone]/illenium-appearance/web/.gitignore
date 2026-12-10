@@ -1,0 +1,28 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+#eslint
+.eslintcache
+
+# testing
+/coverage
+
+# production
+# NOTE: dist/ is intentionally NOT ignored. fxmanifest.lua loads
+# web/dist/index.html directly and game servers do not run a build step,
+# so the compiled bundle has to be committed for the resource to work.
+
+# misc
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

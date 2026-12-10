@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- walnut pistol grip panels -->
+  <path d="M30 18 H58 L66 82 H38 Z" fill="#7a4a24" stroke="#2b2c28" stroke-width="2.5"/>
+  <path d="M36 26 Q48 40 40 56 M50 24 Q60 44 52 74" fill="none" stroke="#a5703d" stroke-width="2"/>
+  <circle cx="48" cy="50" r="3" fill="#85877d"/>
+  <path d="M60 18 H72 L78 82 H68 Z" fill="#8b5a2b" stroke="#2b2c28" stroke-width="2"/>
+</svg>

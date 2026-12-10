@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- wedge sandwich -->
+  <path d="M14 70 L50 22 L86 70 Z" fill="#e8c98f"/>
+  <path d="M18 66 L50 26 L82 66 Z" fill="#f4e2b8"/>
+  <path d="M20 64 L80 64 L82 70 L18 70 Z" fill="#6aa84f"/>
+  <path d="M22 58 L78 58 L80 64 L20 64 Z" fill="#f3d33b"/>
+  <path d="M26 52 L74 52 L78 58 L22 58 Z" fill="#e58b9a"/>
+  <path d="M14 70 L86 70 L84 76 L16 76 Z" fill="#d8b276"/>
+</svg>

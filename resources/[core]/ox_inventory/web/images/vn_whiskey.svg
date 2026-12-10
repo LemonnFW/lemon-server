@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- a short glass of whiskey on ice -->
+  <path d="M24 40 L76 40 L72 86 L28 86 Z" fill="#eef1ef" stroke="#2b2c28" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M26 58 L74 58 L72 84 L28 84 Z" fill="#b8641c"/>
+  <rect x="38" y="50" width="14" height="14" rx="2" fill="#dff1f6" stroke="#2b2c28" stroke-width="2" transform="rotate(-12 45 57)"/>
+  <rect x="52" y="54" width="12" height="12" rx="2" fill="#dff1f6" stroke="#2b2c28" stroke-width="2" transform="rotate(10 58 60)"/>
+  <path d="M24 40 L76 40 L72 86 L28 86 Z" fill="none" stroke="#2b2c28" stroke-width="3" stroke-linejoin="round"/>
+</svg>

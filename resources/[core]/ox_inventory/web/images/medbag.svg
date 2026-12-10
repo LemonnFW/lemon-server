@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- EMS bag -->
+  <rect x="14" y="34" width="72" height="50" rx="8" fill="#c7271c"/>
+  <path d="M36 34 V26 Q36 20 42 20 H58 Q64 20 64 26 V34" stroke="#2b2c28" stroke-width="6" fill="none"/>
+  <rect x="44" y="46" width="12" height="28" fill="#ece8dc"/>
+  <rect x="36" y="54" width="28" height="12" fill="#ece8dc"/>
+  <rect x="14" y="74" width="72" height="4" fill="#8f1c14"/>
+</svg>

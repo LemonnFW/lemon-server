@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- scuffed USB dongle with a status light -->
+  <rect x="18" y="34" width="52" height="32" rx="6" fill="#22231f"/>
+  <rect x="22" y="38" width="44" height="24" rx="3" fill="#2f312b"/>
+  <rect x="70" y="40" width="16" height="20" rx="1.5" fill="#c9c3b1"/>
+  <rect x="74" y="45" width="4" height="3" fill="#55574f"/>
+  <rect x="74" y="52" width="4" height="3" fill="#55574f"/>
+  <circle cx="30" cy="50" r="4" fill="#5fd38a"/>
+  <circle cx="30" cy="50" r="7" fill="#5fd38a" opacity="0.25"/>
+  <path d="M40 46 h20 M40 54 h14" stroke="#55574f" stroke-width="3" stroke-linecap="round"/>
+  <path d="M24 64 l6 -4" stroke="#55574f" stroke-width="1.5"/>
+</svg>

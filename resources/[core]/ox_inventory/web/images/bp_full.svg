@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- four sheets taped together -->
+  <rect x="12" y="14" width="76" height="68" fill="#1f4e8c" stroke="#2b2c28" stroke-width="3"/>
+  <path d="M50 14 L50 82 M12 48 L88 48" stroke="#163a69" stroke-width="2"/>
+  <path d="M20 22 L44 22 M20 29 L40 29 M20 36 L44 36 M56 22 L80 22 M56 29 L74 29 M20 56 L42 56 M20 63 L38 63 M56 56 L80 56 M56 63 L72 63 M56 70 L78 70" stroke="#e8f0fb" stroke-width="2.2" stroke-linecap="round" opacity="0.85"/>
+  <rect x="44" y="42" width="12" height="12" fill="#e9dfb8" stroke="#2b2c28" stroke-width="1.5" opacity="0.95" transform="rotate(12 50 48)"/>
+  <rect x="44" y="8" width="12" height="10" fill="#e9dfb8" stroke="#2b2c28" stroke-width="1.5" opacity="0.95"/>
+  <rect x="44" y="78" width="12" height="10" fill="#e9dfb8" stroke="#2b2c28" stroke-width="1.5" opacity="0.95"/>
+</svg>

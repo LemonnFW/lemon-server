@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect x="12" y="32" width="76" height="48" rx="7" fill="#26231f"/>
+  <path d="M34 32l6-9h20l6 9z" fill="#34302b"/>
+  <circle cx="50" cy="56" r="18" fill="#0f1012" stroke="#8a8378" stroke-width="4"/>
+  <circle cx="50" cy="56" r="8" fill="#3d2a5c"/>
+  <circle cx="45" cy="51" r="2.5" fill="#e8dcf5"/>
+  <rect x="70" y="38" width="10" height="6" rx="1.5" fill="#f0e9df"/>
+  <rect x="16" y="37" width="16" height="7" rx="1" fill="#e2b714"/>
+  <text x="24" y="43" font-family="Arial, sans-serif" font-weight="900" font-size="6" text-anchor="middle" fill="#1b1916">PRESS</text>
+</svg>

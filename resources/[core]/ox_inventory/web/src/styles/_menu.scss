@@ -1,0 +1,52 @@
+// [LEMON PATCH] The right-click menu: a bone index card with ruled rows; hovering inks the row.
+@use 'tokens' as *;
+
+.context-menu-list {
+  min-width: 200px;
+  display: flex;
+  flex-direction: column;
+  padding: 4px 0;
+  background-color: var(--bone);
+  color: var(--ink);
+  border: none;
+  border-top: 3px solid var(--alarm);
+  border-radius: 2px;
+  box-shadow: var(--paper-shadow);
+  outline: none;
+}
+
+.context-menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background-color: transparent;
+  border: none;
+  border-bottom: 1px solid var(--bone-edge);
+  border-radius: 0;
+  outline: none;
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 13px;
+  text-align: left;
+
+  &:last-child {
+    border-bottom: none;
+  }
+  &:active {
+    transform: none;
+  }
+  &:hover,
+  &:focus-visible,
+  &[data-open] {
+    background-color: var(--ink);
+    color: var(--bone);
+    cursor: pointer;
+  }
+  &:disabled {
+    color: var(--pencil);
+    background-color: transparent;
+    cursor: default;
+  }
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- a banded stack of notes from a safe: paper band across the middle -->
+  <rect x="16" y="34" width="68" height="34" rx="3" fill="#4f7a4c" stroke="#2b2c28" stroke-width="2.5"/>
+  <rect x="16" y="28" width="68" height="8" rx="2" fill="#5f8a5b" stroke="#2b2c28" stroke-width="2"/>
+  <rect x="16" y="22" width="68" height="8" rx="2" fill="#6c9767" stroke="#2b2c28" stroke-width="2"/>
+  <rect x="42" y="20" width="16" height="50" fill="#ece8dc" stroke="#2b2c28" stroke-width="2"/>
+  <path d="M45 40 h10 M45 46 h10" stroke="#55574f" stroke-width="1.5"/>
+</svg>

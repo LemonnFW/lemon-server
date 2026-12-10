@@ -1,0 +1,119 @@
+// [LEMON PATCH] A slot is a ruled ledger cell: icon in the middle, the name typed underneath,
+// the count in a cobalt rubber stamp, the weight in pencil, the hotbar number in the corner.
+@use 'tokens' as *;
+
+.inventory-slot {
+  position: relative;
+  box-sizing: border-box;
+  border-right: 1px solid var(--bone-edge);
+  border-bottom: 1px solid var(--bone-edge);
+  // the cell has its own paper, so ox's disabled filter (brightness + grayscale) darkens the whole cell
+  background-color: var(--bone);
+  background-repeat: no-repeat;
+  background-position: center 42%;
+  background-size: 6vh;
+  image-rendering: -webkit-optimize-contrast;
+  color: var(--ink);
+}
+
+.item-slot-wrapper {
+  position: relative;
+  height: 100%;
+}
+
+.ledger-hot {
+  position: absolute;
+  left: 0.4vh;
+  top: 0.3vh;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.3vh;
+  color: var(--pencil);
+}
+
+.ledger-count {
+  position: absolute;
+  right: 0.4vh;
+  top: 0.4vh;
+  min-width: 1.6vh;
+  height: 1.6vh;
+  padding: 0 0.35vh;
+  box-sizing: border-box;
+  border: 0.15vh solid var(--cobalt);
+  border-radius: 1vh;
+  color: var(--cobalt);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.15vh;
+  line-height: 1.3vh;
+  text-align: center;
+  white-space: nowrap;
+  transform: rotate(-8deg);
+  background: rgba(236, 232, 220, 0.7);
+}
+
+.ledger-weight {
+  position: absolute;
+  left: 0.4vh;
+  bottom: 1.9vh;
+  font-size: 0.95vh;
+  font-weight: 600;
+  color: var(--pencil);
+}
+
+.ledger-name {
+  position: absolute;
+  left: 0.3vh;
+  right: 0.3vh;
+  bottom: 0.45vh;
+  text-align: center;
+  font-size: 1vh;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--graphite);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+// durability: a thin ink line along the bottom edge, red when low
+.durability-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  overflow: hidden;
+
+  .bar-fill {
+    height: 100%;
+    background-color: var(--ink);
+    transition: width 0.3s ease;
+  }
+
+  &[data-level='low'] .bar-fill {
+    background-color: var(--alarm);
+  }
+}
+
+// shop prices (kept from ox; lemon_shops runs the stores, but ox can still open a shop)
+.item-slot-price-wrapper,
+.item-slot-currency-wrapper {
+  position: absolute;
+  left: 0.4vh;
+  top: 0.4vh;
+  display: flex;
+  align-items: center;
+  gap: 0.3vh;
+  padding: 0.1vh 0.4vh;
+  background: var(--ink);
+  color: var(--bone);
+  border-radius: 2px;
+
+  p {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 1.2vh;
+  }
+}

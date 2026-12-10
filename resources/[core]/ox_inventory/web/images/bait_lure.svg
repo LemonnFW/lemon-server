@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- bait tin -->
+  <rect x="22" y="34" width="56" height="40" rx="6" fill="#55574f"/>
+  <ellipse cx="50" cy="34" rx="28" ry="8" fill="#85877d"/>
+  <path d="M36 52 Q44 44 50 54 Q56 64 64 52" stroke="#c9a80f" stroke-width="6" fill="none" stroke-linecap="round"/>
+</svg>

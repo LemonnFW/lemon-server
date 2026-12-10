@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- a roll of bills soaked by a dye pack: green notes under red stain -->
+  <rect x="14" y="30" width="72" height="40" rx="6" fill="#4f7a4c" stroke="#2b2c28" stroke-width="2.5"/>
+  <rect x="20" y="36" width="60" height="28" rx="3" fill="none" stroke="#a9c7a0" stroke-width="1.5"/>
+  <circle cx="50" cy="50" r="9" fill="none" stroke="#a9c7a0" stroke-width="1.5"/>
+  <path d="M14 44 C26 38 30 52 42 46 C54 40 58 58 70 50 C78 45 82 52 86 48 L86 64 C86 67 83 70 80 70 L20 70 C17 70 14 67 14 64 Z" fill="#c8261d" opacity="0.82"/>
+  <circle cx="30" cy="36" r="4" fill="#c8261d" opacity="0.8"/>
+  <circle cx="64" cy="33" r="3" fill="#c8261d" opacity="0.75"/>
+  <circle cx="78" cy="40" r="2.5" fill="#c8261d" opacity="0.7"/>
+</svg>

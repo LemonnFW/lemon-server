@@ -1,0 +1,156 @@
+// [LEMON PATCH] The server's UI theme (lemon_ui /uitheme) for the inventory: <html data-theme="paper | modern | future">.
+// Paperwork is the ledger skin as it is (tokens.scss). Modern and Futuristic use the same token values as
+// lemon_ui/web/src/styles/themes.css, plus their own take on the ledger's paper details.
+
+// ---------------------------------------------------------------------------
+// Modern: frosted dark glass, soft tiles, one calm accent
+// ---------------------------------------------------------------------------
+:root[data-theme='modern'] {
+  --bone: rgba(19, 21, 26, 0.9);
+  --bone-shade: #262a31;
+  --bone-edge: #363b46;
+  --ink: #f3f4f6;
+  --graphite: #b4b9c3;
+  --pencil: #7d8391;
+  --lemon: #a8b8ff;
+  --lemon-deep: #7f93f0;
+  --alarm: #ff7a7a;
+  --verdant: #6fdba5;
+  --cobalt: #8ab4ff;
+  --font-display: 'Geist Variable', 'Segoe UI', sans-serif;
+  --font-body: 'Geist Variable', 'Segoe UI', sans-serif;
+  --paper-shadow: 0 2vh 4vh -2vh rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(255, 255, 255, 0.06);
+  --ease: cubic-bezier(0.34, 1.3, 0.5, 1);
+
+  .inventory-grid-wrapper,
+  .useful-controls-dialog {
+    background-image: none;
+    border-radius: 18px;
+    padding-left: 1.6vh;
+    backdrop-filter: blur(22px) saturate(140%);
+  }
+  .ledger-head { border-bottom: 1px solid var(--bone-edge); }
+  .ledger-form, .ledger-owner, .ledger-load, .ledger-name { text-transform: none; letter-spacing: 0; }
+  .ledger-owner { font-weight: 600; letter-spacing: -0.01em; }
+  .ledger-load { font-weight: 500; color: var(--graphite); }
+
+  // the weight ruler becomes a soft bar
+  .weight-bar {
+    height: 0.8vh;
+    border-radius: 1vh;
+    border-right: 0;
+    background-image: none;
+    background-color: var(--bone-shade);
+    .bar-fill { opacity: 1; mix-blend-mode: normal; border-radius: 1vh; }
+  }
+
+  // tiles instead of a ruled grid
+  .inventory-grid-container { gap: 0.5vh; border: 0; padding-right: 0.3vh; }
+  .inventory-slot {
+    border: 1px solid var(--bone-edge);
+    border-radius: 12px;
+    background-color: var(--bone-shade);
+  }
+  .ledger-count {
+    transform: none;
+    border: 0;
+    border-radius: 1vh;
+    background: rgba(168, 184, 255, 0.18);
+    color: var(--lemon);
+    font-family: var(--font-body);
+    font-weight: 600;
+  }
+  .ledger-name { font-weight: 500; color: var(--graphite); }
+
+  .hotbar-container, .tooltip-wrapper, .context-menu-list { border-radius: 14px; backdrop-filter: blur(18px); }
+  .hotbar-item-slot, .item-notification-item-box, .item-drag-preview { border-radius: 12px; }
+  .item-drag-preview { rotate: 0deg; }
+  .item-notification-action-box { transform: translate(-50%, -50%); border-radius: 999px; background: var(--bone-shade); }
+  .item-notification-action-box * { text-transform: none; letter-spacing: 0; font-family: var(--font-body); }
+  .inventory-control .inventory-control-input,
+  .inventory-control .inventory-control-button { border-radius: 10px; text-transform: none; letter-spacing: 0; }
+  .tooltip-header-wrapper * , .ledger-row * { text-transform: none; letter-spacing: 0; }
+}
+
+// ---------------------------------------------------------------------------
+// Futuristic: near-black glass, cyan lines, mono numbers, glow
+// ---------------------------------------------------------------------------
+:root[data-theme='future'] {
+  --bone: rgba(3, 10, 16, 0.9);
+  --bone-shade: #0a1c26;
+  --bone-edge: #13707f;
+  --ink: #d6f8ff;
+  --graphite: #84b6c4;
+  --pencil: #4f7f8f;
+  --lemon: #00e5ff;
+  --lemon-deep: #00a9c2;
+  --alarm: #ff2bd6;
+  --verdant: #3dffa8;
+  --cobalt: #4d9dff;
+  --font-display: 'Chakra Petch', 'Segoe UI', sans-serif;
+  --font-body: 'Chakra Petch', 'Segoe UI', sans-serif;
+  --paper-shadow: 0 0 0 1px rgba(0, 229, 255, 0.25), 0 0 3vh -0.6vh rgba(0, 229, 255, 0.45);
+  --ease: cubic-bezier(0.7, 0, 0.2, 1);
+
+  .inventory-grid-wrapper,
+  .useful-controls-dialog {
+    background-image:
+      repeating-linear-gradient(0deg, rgba(0, 229, 255, 0.035) 0 1px, transparent 1px 3px),
+      linear-gradient(rgba(0, 229, 255, 0.045) 1px, transparent 1px);
+    background-size: auto, 100% 24px;
+    padding-left: 1.6vh;
+    border-radius: 0;
+    clip-path: polygon(14px 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%, 0 14px);
+    backdrop-filter: blur(6px);
+  }
+  .ledger-head { border-bottom: 1px solid var(--lemon); }
+  .ledger-form::before { content: '// '; color: var(--lemon); }
+  .ledger-owner { letter-spacing: 0.12em; color: #fff; text-shadow: 0 0 1.2vh rgba(0, 229, 255, 0.5); font-size: 1.8vh; }
+  .ledger-load { font-family: 'Share Tech Mono', monospace; font-weight: 400; color: var(--lemon); }
+
+  .weight-bar {
+    border-right-color: var(--lemon);
+    background-image: repeating-linear-gradient(90deg, rgba(0, 229, 255, 0.25) 0 1px, transparent 1px 10%);
+    .bar-fill {
+      opacity: 1;
+      mix-blend-mode: normal;
+      background-image: repeating-linear-gradient(90deg, transparent 0 0.5vh, rgba(0, 0, 0, 0.55) 0.5vh 0.7vh);
+      box-shadow: 0 0 1.2vh rgba(0, 229, 255, 0.6);
+    }
+  }
+
+  .inventory-grid-container { gap: 0.35vh; border: 0; padding-right: 0.3vh; }
+  .inventory-slot {
+    border: 1px solid rgba(0, 229, 255, 0.28);
+    background-color: rgba(0, 229, 255, 0.04);
+    clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
+  }
+  .ledger-count {
+    transform: none;
+    border-radius: 0;
+    border-width: 1px;
+    border-color: var(--lemon);
+    color: var(--lemon);
+    background: rgba(0, 229, 255, 0.08);
+    font-family: 'Share Tech Mono', monospace;
+    font-weight: 400;
+    text-shadow: 0 0 0.6vh rgba(0, 229, 255, 0.7);
+  }
+  .ledger-weight, .ledger-hot { font-family: 'Share Tech Mono', monospace; }
+  .ledger-name { letter-spacing: 0.1em; color: var(--graphite); }
+
+  .hotbar-container, .tooltip-wrapper, .context-menu-list {
+    border-radius: 0;
+    clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+  }
+  .hotbar-item-slot, .item-notification-item-box, .item-drag-preview { border-radius: 0; }
+  .item-drag-preview { rotate: 0deg; box-shadow: 0 0 2vh rgba(0, 229, 255, 0.5); }
+  .item-notification-action-box {
+    transform: translate(-50%, -50%);
+    border-radius: 0;
+    background: rgba(3, 10, 16, 0.85);
+    text-shadow: 0 0 0.6vh currentColor;
+  }
+  .inventory-control .inventory-control-input,
+  .inventory-control .inventory-control-button { border-radius: 0; }
+}

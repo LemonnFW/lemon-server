@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- bolt cutters: two long red handles, short steel jaws -->
+  <path d="M22 86 L48 46" stroke="#b8322a" stroke-width="9" stroke-linecap="round"/>
+  <path d="M40 90 L54 48" stroke="#b8322a" stroke-width="9" stroke-linecap="round"/>
+  <path d="M48 46 L60 22 L66 26 L56 50 Z" fill="#8a8d86" stroke="#2b2c28" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M54 48 L72 28 L76 34 L60 52 Z" fill="#a6a9a1" stroke="#2b2c28" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="54" cy="48" r="4.5" fill="#2b2c28"/>
+</svg>

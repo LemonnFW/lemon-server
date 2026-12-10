@@ -1,0 +1,11 @@
+// [LEMON PATCH] Lemon ledger skin. ox's original stylesheet is replaced by these partials.
+// Spec: docs/superpowers/specs/2026-11-19-inventory-ledger-design.md
+@use 'styles/tokens';
+@use 'styles/base';
+@use 'styles/panel';
+@use 'styles/slot';
+@use 'styles/controls';
+@use 'styles/tooltip';
+@use 'styles/menu';
+@use 'styles/hotbar';
+@use 'styles/themes';

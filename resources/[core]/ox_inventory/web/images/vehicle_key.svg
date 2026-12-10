@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- paper key tag on a ring, Lemon style -->
+  <circle cx="30" cy="30" r="14" fill="none" stroke="#c9c3b1" stroke-width="5"/>
+  <path d="M40 40 L58 58" stroke="#55574f" stroke-width="7" stroke-linecap="round"/>
+  <path d="M54 54 L82 82 M70 70 L64 76 M77 77 L71 83" stroke="#55574f" stroke-width="7" stroke-linecap="round"/>
+  <rect x="14" y="52" width="36" height="24" rx="3" transform="rotate(-20 32 64)" fill="#ece8dc" stroke="#22231f" stroke-width="2.5"/>
+  <rect x="14" y="52" width="9" height="24" rx="2" transform="rotate(-20 32 64)" fill="#f3d33b"/>
+  <path d="M27 60 h17 M27 66 h12" transform="rotate(-20 32 64)" stroke="#22231f" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- hot wings in a basket -->
+  <path d="M14 56 L86 56 L78 86 L22 86 Z" fill="#d8d6cf" stroke="#2b2c28" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M14 56 L86 56" stroke="#c2392b" stroke-width="3" stroke-dasharray="6 5"/>
+  <g fill="#b5481f" stroke="#2b2c28" stroke-width="3">
+    <ellipse cx="34" cy="50" rx="14" ry="9" transform="rotate(-20 34 50)"/>
+    <ellipse cx="58" cy="46" rx="15" ry="9" transform="rotate(15 58 46)"/>
+    <ellipse cx="46" cy="38" rx="13" ry="8" transform="rotate(-5 46 38)"/>
+  </g>
+  <circle cx="70" cy="30" r="2" fill="#c2392b"/><circle cx="76" cy="38" r="1.6" fill="#c2392b"/>
+</svg>

@@ -1,0 +1,13 @@
+# Server data FXServer creates
+cache/
+db/
+txData/
+
+# The Lemon scripts (escrowed, from the Cfx portal) are not part of this repo
+resources/[lemon]/*
+!resources/[lemon]/README.md
+
+# Maps you download yourself
+resources/[assets]/pillbox_hospital/
+resources/[assets]/patoche_free_cardealer/
+resources/[assets]/vw_upna/

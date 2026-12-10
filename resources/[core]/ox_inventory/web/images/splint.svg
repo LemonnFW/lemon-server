@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- rolled aluminium splint -->
+  <path d="M20 70 L62 28 Q70 20 78 28 Q86 36 78 44 L36 86 Q28 94 20 86 Q12 78 20 70 Z" fill="#e2b300"/>
+  <path d="M27 72 L64 35" stroke="#9a7a00" stroke-width="3"/>
+  <path d="M35 80 L72 43" stroke="#9a7a00" stroke-width="3"/>
+  <circle cx="71" cy="35" r="7" fill="#2b2c28"/>
+</svg>

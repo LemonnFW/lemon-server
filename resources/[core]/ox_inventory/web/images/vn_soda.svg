@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- a fountain soda: paper cup, lid, straw -->
+  <path d="M60 6 L52 28" stroke="#2b2c28" stroke-width="6" stroke-linecap="round"/>
+  <path d="M60 6 L52 28" stroke="#d6453a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M28 30 L72 30 L65 92 L35 92 Z" fill="#f6f1e3" stroke="#2b2c28" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M30 50 L70 50 L68 66 L32 66 Z" fill="#d6453a"/>
+  <path d="M41 58 Q50 52 59 58" stroke="#f6f1e3" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M24 24 L76 24 L74 32 L26 32 Z" fill="#cfd6d2" stroke="#2b2c28" stroke-width="3" stroke-linejoin="round"/>
+</svg>

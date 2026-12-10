@@ -1,0 +1,119 @@
+// [LEMON PATCH] The tooltip: a small torn ledger slip. Name, type, a rule, the description, then ledger rows.
+@use 'tokens' as *;
+
+.tooltip-wrapper {
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  width: 220px;
+  min-width: 220px;
+  box-sizing: border-box;
+  padding: 10px 12px 16px;
+  background: var(--bone);
+  color: var(--ink);
+  box-shadow: var(--paper-shadow);
+  border-top: 3px solid var(--ink);
+  border-radius: 2px 2px 0 0;
+  // torn bottom edge
+  -webkit-mask:
+    linear-gradient(#000 0 0) top / 100% calc(100% - 6px) no-repeat,
+    conic-gradient(from -45deg at bottom, transparent 90deg, #000 0) bottom / 10px 6px repeat-x;
+
+  p {
+    font-size: 12px;
+    font-weight: 500;
+  }
+}
+
+.tooltip-header-wrapper {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+
+  p {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 18px;
+    line-height: 1.1;
+    text-transform: uppercase;
+  }
+
+  p + p {
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 10px;
+    letter-spacing: 0.06em;
+    color: var(--pencil);
+  }
+}
+
+.divider {
+  width: 100%;
+  height: 2px;
+  margin: 5px 0 2px;
+  background-color: var(--ink);
+}
+
+.tooltip-description {
+  padding: 4px 0 6px;
+  color: var(--graphite);
+}
+
+.tooltip-markdown > p {
+  margin: 0;
+}
+
+.ledger-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 3px 0;
+  border-bottom: 1px solid var(--bone-edge);
+
+  span:first-child {
+    color: var(--pencil);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 10px;
+    letter-spacing: 0.05em;
+    white-space: nowrap;
+  }
+  span:last-child {
+    font-weight: 700;
+    text-align: right;
+  }
+}
+
+.tooltip-crafting-duration {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+
+  svg {
+    padding-right: 3px;
+    fill: var(--ink);
+  }
+  p {
+    font-size: 14px;
+  }
+}
+
+.tooltip-ingredients {
+  padding-top: 5px;
+}
+
+.tooltip-ingredient {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  border-bottom: 1px solid var(--bone-edge);
+
+  img {
+    width: 28px;
+    height: 28px;
+    padding-right: 5px;
+  }
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- spray can: a tall can, a cap, a nozzle and a puff of paint -->
+  <rect x="34" y="34" width="30" height="56" rx="6" fill="#d8d6cf" stroke="#2b2c28" stroke-width="3"/>
+  <rect x="34" y="50" width="30" height="22" fill="#8e44c9" stroke="#2b2c28" stroke-width="3"/>
+  <path d="M37 34 Q49 22 61 34 Z" fill="#a6a9a1" stroke="#2b2c28" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="45" y="18" width="8" height="8" rx="1.5" fill="#2b2c28"/>
+  <circle cx="30" cy="20" r="5" fill="#8e44c9" opacity="0.55"/>
+  <circle cx="22" cy="14" r="3.5" fill="#8e44c9" opacity="0.4"/>
+  <circle cx="24" cy="26" r="3" fill="#8e44c9" opacity="0.35"/>
+  <circle cx="16" cy="22" r="2.2" fill="#8e44c9" opacity="0.3"/>
+</svg>

@@ -1,0 +1,113 @@
+// [LEMON PATCH] Inventory panels as ledger sheets: header, ruler gauge and the ruled grid.
+@use 'tokens' as *;
+
+.inventory-wrapper {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  gap: 2.4vh;
+}
+
+.inventory-grid-wrapper {
+  @include ledger-sheet;
+  display: flex;
+  flex-direction: column;
+  padding: 1.4vh 1.4vh 1.6vh ($marginInset + 12px);
+  border-radius: 2px;
+}
+
+// header: form label, owner, load
+.ledger-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1.2vh;
+  padding-bottom: 0.5vh;
+  border-bottom: 2px solid var(--ink);
+}
+
+.ledger-head-title {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.ledger-form {
+  font: 600 0.85vh var(--font-body);
+  font-size: max(9px, 0.85vh);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--pencil);
+}
+
+.ledger-owner {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 2.2vh;
+  line-height: 1;
+  text-transform: uppercase;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ledger-load {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.4vh;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+// the weight ruler: major ticks every 10%, minor every 2%, lemon highlighter fill
+.weight-bar {
+  position: relative;
+  height: 1.2vh;
+  margin: 0.4vh 0 0.9vh;
+  overflow: hidden;
+  background-image:
+    repeating-linear-gradient(90deg, var(--graphite) 0 1px, transparent 1px 10%),
+    repeating-linear-gradient(90deg, var(--pencil) 0 1px, transparent 1px 2%);
+  background-size:
+    100% 100%,
+    100% 45%;
+  background-repeat: no-repeat;
+  border-right: 1px solid var(--graphite);
+
+  .bar-fill {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    background-color: var(--lemon);
+    opacity: 0.75;
+    mix-blend-mode: multiply;
+    transition:
+      width 0.3s ease,
+      background-color 0.3s ease;
+  }
+
+  &[data-level='over'] .bar-fill {
+    background-color: var(--alarm);
+    opacity: 0.55;
+  }
+}
+
+// the ruled grid: cells share hairlines, no gaps
+.inventory-grid-container {
+  display: grid;
+  height: calc(#{$gridRows} * #{$gridSize} + 1px);
+  grid-template-columns: repeat($gridCols, $gridSize);
+  grid-auto-rows: $gridSize;
+  gap: 0;
+  overflow-y: scroll;
+  border-top: 1px solid var(--bone-edge);
+  border-left: 1px solid var(--bone-edge);
+}
+
+// [LEMON PATCH] no inventory on this side: keep its space (the layout stays centred) but draw nothing
+.inventory-grid-wrapper[data-empty] {
+  visibility: hidden;
+}

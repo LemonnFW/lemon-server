@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- house key with a numbered paper tag -->
+  <circle cx="34" cy="40" r="15" fill="none" stroke="#b08a2e" stroke-width="7"/>
+  <path d="M46 49 L82 85" stroke="#b08a2e" stroke-width="7" stroke-linecap="round"/>
+  <path d="M68 71 L76 63 M75 78 L82 71" stroke="#b08a2e" stroke-width="6" stroke-linecap="round"/>
+  <path d="M24 32 L10 18" stroke="#2b2c28" stroke-width="1.5"/>
+  <rect x="2" y="4" width="20" height="16" rx="2" fill="#ece8dc" stroke="#2b2c28" stroke-width="1.5" transform="rotate(-12 12 12)"/>
+  <path d="M7 11 h10 M7 15 h7" stroke="#c7271c" stroke-width="1.6" transform="rotate(-12 12 12)"/>
+</svg>

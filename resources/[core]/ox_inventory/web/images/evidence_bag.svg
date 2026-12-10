@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- empty evidence bag -->
+  <rect x="22" y="14" width="56" height="74" rx="4" fill="#e9eef2" stroke="#9aa6b2" stroke-width="2"/>
+  <rect x="22" y="14" width="56" height="12" fill="#c7271c"/>
+  <rect x="30" y="36" width="40" height="22" fill="#fff" stroke="#9aa6b2"/>
+  <path d="M33 43 H66 M33 50 H58" stroke="#9aa6b2" stroke-width="2"/>
+</svg>

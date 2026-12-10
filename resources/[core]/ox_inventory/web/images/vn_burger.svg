@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- smash burger: bun, patty, cheese, lettuce -->
+  <path d="M18 46 Q50 10 82 46 Z" fill="#d99a45" stroke="#2b2c28" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M16 52 Q50 44 84 52 L80 58 Q50 52 20 58 Z" fill="#6bb04a" stroke="#2b2c28" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M22 56 L78 56 L70 66 L58 58 L46 66 L34 58 Z" fill="#f3c63b" stroke="#2b2c28" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="18" y="60" width="64" height="10" rx="4" fill="#5a3a22" stroke="#2b2c28" stroke-width="3"/>
+  <path d="M18 74 L82 74 Q80 88 50 88 Q20 88 18 74 Z" fill="#d99a45" stroke="#2b2c28" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="38" cy="30" r="1.8" fill="#f4e4c1"/><circle cx="52" cy="24" r="1.8" fill="#f4e4c1"/><circle cx="64" cy="32" r="1.8" fill="#f4e4c1"/>
+</svg>

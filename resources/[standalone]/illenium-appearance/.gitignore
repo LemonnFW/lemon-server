@@ -1,0 +1,21 @@
+# dependencies (the NUI bundle in web/dist is committed instead - see below)
+node_modules/
+
+# logs / debug output
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# editor / OS noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# machine-specific tool state
+.claude/settings.local.json
+
+# local env
+.env
+.env.*.local

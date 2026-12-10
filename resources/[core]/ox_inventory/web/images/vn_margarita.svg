@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- a margarita: salted rim, lime wedge -->
+  <path d="M16 22 L84 22 L56 52 L44 52 Z" fill="#cfe38a" stroke="#2b2c28" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M16 22 L84 22" stroke="#f6f1e3" stroke-width="5" stroke-linecap="round"/>
+  <path d="M48 52 L48 80 M52 52 L52 80" stroke="#2b2c28" stroke-width="3"/>
+  <path d="M32 86 Q50 78 68 86 Z" fill="#eef1ef" stroke="#2b2c28" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M70 22 A12 12 0 0 1 82 10 L76 22 Z" fill="#6bb04a" stroke="#2b2c28" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

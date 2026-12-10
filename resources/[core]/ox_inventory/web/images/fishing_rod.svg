@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- rod and reel -->
+  <path d="M18 84 L84 14" stroke="#2b2c28" stroke-width="5" stroke-linecap="round"/>
+  <path d="M84 14 Q92 40 74 70" stroke="#85877d" stroke-width="1.5" fill="none"/>
+  <circle cx="32" cy="70" r="9" fill="#c7271c"/><circle cx="32" cy="70" r="3" fill="#ece8dc"/>
+</svg>

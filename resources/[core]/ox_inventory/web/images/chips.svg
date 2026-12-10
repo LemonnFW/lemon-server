@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- crinkled chip bag -->
+  <path d="M26 16 L74 16 L70 24 L78 80 L74 86 L26 86 L22 80 L30 24 Z" fill="#f3d33b"/>
+  <path d="M26 16 L74 16 L72 22 L28 22 Z" fill="#c9a80f"/>
+  <path d="M24 82 L76 82 L74 86 L26 86 Z" fill="#c9a80f"/>
+  <circle cx="50" cy="50" r="15" fill="#d9432f"/>
+  <path d="M41 50 q9 -9 18 0 q-9 9 -18 0" fill="#f3d33b"/>
+</svg>

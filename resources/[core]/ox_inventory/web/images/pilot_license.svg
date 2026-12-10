@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- licence card -->
+  <rect x="10" y="24" width="80" height="52" rx="6" fill="#f4efe2" stroke="#55574f" stroke-width="2"/>
+  <rect x="10" y="24" width="80" height="13" rx="6" fill="#13243f"/>
+  <rect x="10" y="31" width="80" height="6" fill="#13243f"/>
+  <rect x="17" y="43" width="20" height="25" rx="2" fill="#c9c3b1"/>
+  <circle cx="27" cy="51" r="5" fill="#85877d"/>
+  <path d="M19 66 Q27 56 35 66 Z" fill="#85877d"/>
+  <rect x="43" y="45" width="38" height="4" rx="2" fill="#55574f"/>
+  <rect x="43" y="53" width="30" height="4" rx="2" fill="#85877d"/>
+  <rect x="43" y="61" width="34" height="4" rx="2" fill="#85877d"/>
+  <text x="84" y="34" font-family="Arial" font-weight="bold" font-size="9" fill="#fff" text-anchor="end">PL</text>
+</svg>

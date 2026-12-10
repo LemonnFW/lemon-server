@@ -1,0 +1,44 @@
+// [LEMON PATCH] Lemon design tokens, copied from lemon_ui/web/src/styles/tokens.css.
+
+// ox's grid sizing (kept so other resolutions scale the same way)
+$gridCols: 5;
+$gridRows: 5;
+$gridSize: 10.2vh;
+
+// the ledger's red margin line
+$marginLine: rgba(217, 67, 47, 0.45);
+$marginInset: 18px;
+
+:root {
+  --bone: #ece8dc;
+  --bone-shade: #dcd7c8;
+  --bone-edge: #c9c3b1;
+  --ink: #22231f;
+  --graphite: #55574f;
+  --pencil: #85877d;
+  --lemon: #f3d33b;
+  --lemon-deep: #c9a80f;
+  --alarm: #d9432f;
+  --verdant: #4f8a5b;
+  --cobalt: #3a64b8;
+
+  --font-display: 'Big Shoulders Display Variable', 'Arial Narrow', sans-serif;
+  --font-body: 'Public Sans Variable', 'Segoe UI', sans-serif;
+
+  --paper-shadow: 0 1.4vh 2.6vh -1.2vh rgba(0, 0, 0, 0.8);
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+// A sheet of ledger paper: bone stock with the red margin line.
+@mixin ledger-sheet {
+  background-color: var(--bone);
+  background-image: linear-gradient(
+    90deg,
+    transparent $marginInset,
+    $marginLine $marginInset,
+    $marginLine ($marginInset + 1px),
+    transparent ($marginInset + 1px)
+  );
+  box-shadow: var(--paper-shadow);
+  color: var(--ink);
+}

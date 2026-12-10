@@ -1,0 +1,80 @@
+/*
+    Lemon: the server's UI theme (lemon_ui /uitheme) for the emote menu. <html data-theme="paper | modern | future">.
+    Paperwork is overrides.css as it is. Values match lemon_ui/web/src/styles/themes.css.
+*/
+
+@font-face { font-family: 'Geist Variable'; font-weight: 100 900; font-display: swap; src: url('../fonts/geist-latin-wght-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Chakra Petch'; font-weight: 500; font-display: swap; src: url('../fonts/chakra-petch-latin-500-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Chakra Petch'; font-weight: 600; font-display: swap; src: url('../fonts/chakra-petch-latin-600-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Chakra Petch'; font-weight: 700; font-display: swap; src: url('../fonts/chakra-petch-latin-700-normal.woff2') format('woff2'); }
+
+/* ---------------- Modern: frosted dark glass, soft corners, one calm accent ---------------- */
+:root[data-theme='modern'] {
+    --lm-bone: rgba(19, 21, 26, 0.92); --lm-bone-shade: #262a31; --lm-bone-edge: #363b46;
+    --lm-ink: #f3f4f6; --lm-graphite: #b4b9c3; --lm-pencil: #7d8391;
+    --lm-lemon: #a8b8ff; --lm-lemon-deep: #7f93f0; --lm-alarm: #ff7a7a;
+    --lm-display: 'Geist Variable', 'Segoe UI', sans-serif;
+    --lm-body: 'Geist Variable', 'Segoe UI', sans-serif;
+    --color-bg-sidebar: #0f1115;
+    --color-btn-bg: #262a31; --color-btn-popover-bg: #262a31;
+    --border-radius-menu: 18px; --border-radius-search-bar: 10px;
+    --border-radius-btn-sidebar: 10px; --border-radius-btn-sidebar-hover: 10px;
+    --border-radius-btn-emote: 10px; --border-radius-btn-emote-hover: 10px;
+}
+:root[data-theme='modern'] .main-container::before { display: none; }
+:root[data-theme='modern'] .main-container { padding-left: 0; }
+:root[data-theme='modern'] .menu-container, :root[data-theme='modern'] .popover { backdrop-filter: blur(22px) saturate(140%); }
+:root[data-theme='modern'] .header-container::before,
+:root[data-theme='modern'] .header-container::after,
+:root[data-theme='modern'] .btn-emote,
+:root[data-theme='modern'] .btn-sidebar-label,
+:root[data-theme='modern'] .btn-keybind { text-transform: none; letter-spacing: 0; }
+:root[data-theme='modern'] .header-container::after { font-weight: 600; font-size: 2.6rem; }
+:root[data-theme='modern'] .btn-emote { font-weight: 600; font-size: 1.3rem; }
+
+/* ---------------- Futuristic: near-black glass, cyan lines, glow ---------------- */
+:root[data-theme='future'] {
+    --lm-bone: rgba(3, 10, 16, 0.92); --lm-bone-shade: #0a1c26; --lm-bone-edge: #13707f;
+    --lm-ink: #d6f8ff; --lm-graphite: #84b6c4; --lm-pencil: #4f7f8f;
+    --lm-lemon: #00e5ff; --lm-lemon-deep: #00a9c2; --lm-alarm: #ff2bd6;
+    --lm-display: 'Chakra Petch', 'Segoe UI', sans-serif;
+    --lm-body: 'Chakra Petch', 'Segoe UI', sans-serif;
+    --color-bg-sidebar: #010509;
+    --color-btn-bg: #0a1c26; --color-btn-popover-bg: #0a1c26;
+    --box-shadow-menu: 0 0 0 1px rgba(0, 229, 255, 0.25), 0 0 3rem -0.6rem rgba(0, 229, 255, 0.45);
+    --border-radius-menu: 0; --border-radius-search-bar: 0;
+    --border-radius-btn-sidebar: 0; --border-radius-btn-sidebar-hover: 0;
+    --border-radius-btn-emote: 0; --border-radius-btn-emote-hover: 0;
+}
+:root[data-theme='future'] .main-container::before { display: none; }
+:root[data-theme='future'] .main-container { padding-left: 0; }
+:root[data-theme='future'] .menu-container {
+    background-image:
+        repeating-linear-gradient(0deg, rgba(0, 229, 255, 0.035) 0 1px, transparent 1px 3px),
+        linear-gradient(rgba(0, 229, 255, 0.045) 1px, transparent 1px);
+    background-size: auto, 100% 24px;
+    clip-path: polygon(16px 0, 100% 0, 100% calc(100% - 16px), calc(100% - 16px) 100%, 0 100%, 0 16px);
+}
+:root[data-theme='future'] .header-container::before { content: '// Lemon · /e'; color: var(--lm-lemon); }
+:root[data-theme='future'] .header-container::after { color: #fff; letter-spacing: 0.12em; font-size: 2.4rem; text-shadow: 0 0 1.4rem rgba(0, 229, 255, 0.5); }
+:root[data-theme='future'] .btn-emote { letter-spacing: 0.1em; font-size: 1.2rem; border: 1px solid rgba(0, 229, 255, 0.22); }
+:root[data-theme='future'] .btn-emote-favorite { box-shadow: inset 0.3rem 0 0 var(--lm-lemon), 0 0 1rem -0.4rem rgba(0, 229, 255, 0.6); }
+
+/* both dark themes: white cards and the ink strip become dark surfaces */
+:root:not([data-theme='paper']) .search-input,
+:root:not([data-theme='paper']) .btn-emote,
+:root:not([data-theme='paper']) .btn-emote-favorite,
+:root:not([data-theme='paper']) .btn-emoji,
+:root:not([data-theme='paper']) .keybinds-list-item { background: var(--lm-bone-shade); color: var(--lm-ink); }
+:root:not([data-theme='paper']) .btn-emote:hover,
+:root:not([data-theme='paper']) .btn-emote:focus-visible,
+:root:not([data-theme='paper']) .btn-emoji:hover,
+:root:not([data-theme='paper']) .popover-menu-item:hover,
+:root:not([data-theme='paper']) .btn-emote-favorite:hover { background: var(--lm-lemon); color: #0d0f14; }
+:root:not([data-theme='paper']) .btn-sidebar { background: rgba(255, 255, 255, 0.06); }
+:root:not([data-theme='paper']) .btn-sidebar-label { color: var(--lm-graphite); }
+:root:not([data-theme='paper']) .sidebar-button-active button { filter: grayscale(1) brightness(0.25); }
+:root:not([data-theme='paper']) .btn-clear-search,
+:root:not([data-theme='paper']) .btn-keybind { background: var(--lm-lemon) !important; color: #0d0f14 !important; }
+:root:not([data-theme='paper']) .keybind-bind-text { color: #0d0f14; }
+:root:not([data-theme='paper']) .btn-style-reset { color: var(--lm-ink) !important; }

@@ -1,0 +1,170 @@
+// [LEMON PATCH] The middle controls: the amount as a ruled form field, Use / Give / Close as paper slips,
+// and the "useful controls" help sheet.
+@use 'tokens' as *;
+
+.inventory-control {
+  display: flex;
+
+  .inventory-control-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2vh;
+    justify-content: center;
+    align-items: stretch;
+    width: 13vh;
+  }
+
+  .inventory-control-input {
+    padding: 0.6vh 0.4vh 0.3vh;
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 2.6vh;
+    text-align: center;
+    outline: none;
+    border: none;
+    border-bottom: 2px solid var(--ink);
+    border-radius: 2px 2px 0 0;
+    color: var(--ink);
+    background: var(--bone);
+    box-shadow: var(--paper-shadow);
+    transition: border-color 200ms;
+
+    &:focus-within {
+      border-bottom-color: var(--lemon-deep);
+    }
+  }
+
+  .inventory-control-button {
+    width: 100%;
+    padding: 1vh 0.8vh;
+    border: none;
+    border-radius: 2px;
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 1.7vh;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    cursor: pointer;
+    background: var(--bone);
+    color: var(--ink);
+    box-shadow: var(--paper-shadow);
+    transition:
+      transform 120ms var(--ease),
+      background-color 120ms;
+
+    // Use
+    &:nth-of-type(1) {
+      background: var(--ink);
+      color: var(--bone);
+    }
+    // Give
+    &:nth-of-type(2) {
+      background: var(--cobalt);
+      color: var(--bone);
+    }
+    &:hover {
+      transform: translateY(-2px);
+    }
+    &:nth-of-type(3):hover {
+      background: var(--bone-shade);
+    }
+  }
+}
+
+.useful-controls-button {
+  position: absolute !important;
+  bottom: 2.5vh;
+  right: 2.5vh;
+  width: 4.4vh;
+  height: 4.4vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  border-radius: 50% !important;
+  background-color: var(--bone) !important;
+  fill: var(--ink);
+  box-shadow: var(--paper-shadow);
+  cursor: pointer;
+  transition: transform 120ms var(--ease) !important;
+
+  &:hover {
+    transform: translateY(-2px);
+  }
+}
+
+.useful-controls-dialog-overlay {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.useful-controls-dialog {
+  @include ledger-sheet;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 460px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 16px 18px 18px ($marginInset + 14px);
+  border-radius: 2px;
+}
+
+.useful-controls-dialog-title {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 6px;
+  border-bottom: 2px solid var(--ink);
+
+  p {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 22px;
+    text-transform: uppercase;
+  }
+}
+
+.useful-controls-dialog-close {
+  width: 25px;
+  height: 25px;
+  padding: 6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 2px;
+  fill: var(--ink);
+
+  &:hover {
+    background-color: var(--bone-shade);
+    cursor: pointer;
+  }
+}
+
+.useful-controls-content-wrapper {
+  display: flex;
+  flex-direction: column;
+
+  p {
+    font-size: 13px;
+    color: var(--graphite);
+    padding: 8px 0;
+    border-bottom: 1px solid var(--bone-edge);
+  }
+
+  kbd {
+    font: 800 14px var(--font-display);
+    letter-spacing: 0.04em;
+    color: var(--ink);
+  }
+}
+
+.useful-controls-exit-button {
+  position: absolute !important;
+  right: 8px;
+  top: 8px;
+  border-radius: 2px !important;
+  color: var(--pencil) !important;
+}

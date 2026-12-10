@@ -1,0 +1,11 @@
+# Map credits
+
+These maps are other people's work. Lemon never sells them. A map goes in the public base repo only when
+its row says the author allows re-uploading; otherwise the install guide links to the source instead.
+
+| Folder | Author | Source | Public repo |
+|---|---|---|---|
+| joes_bahamamamas_fivem | herr_joe | https://www.gta5-mods.com/users/Herr_joe | Yes (owner confirmed the author's permission, 2026-12-10) |
+| vw_upna | **not known yet** | **not known yet** | Yes (owner confirmed the author's permission, 2026-12-10), once the credit above is filled in |
+| patoche_free_cardealer | Patoche | https://discord.gg/NvrTRdh | Not confirmed |
+| pillbox_hospital | Jobscraft | https://github.com/jobscraft/PillboxHospital-by-Jobscraft | Not confirmed (no licence stated) |

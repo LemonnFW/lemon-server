@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- fish -->
+  <path d="M14 50 Q40 24 70 40 L88 28 L84 50 L88 72 L70 60 Q40 76 14 50 Z" fill="#8fae6b"/>
+  <path d="M30 50 Q45 44 62 48" stroke="#ffffff55" stroke-width="2" fill="none"/>
+  <circle cx="26" cy="47" r="3" fill="#1d1d1b"/>
+</svg>
