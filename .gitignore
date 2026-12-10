@@ -8,6 +8,4 @@ resources/[lemon]/*
 !resources/[lemon]/README.md
 
 # Maps you download yourself
-resources/[assets]/pillbox_hospital/
-resources/[assets]/patoche_free_cardealer/
 resources/[assets]/vw_upna/
