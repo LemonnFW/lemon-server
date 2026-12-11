@@ -5,6 +5,7 @@ setup, and every resource Lemon runs on. The Lemon scripts themselves are not in
 from the Cfx portal with your subscription and put them in `resources/[lemon]`.
 
 ```
+SETUP.md          step by step setup guide
 server.cfg        load order and settings
 secrets.cfg       licence key, database, webhooks, tokens (blank: fill it in, never commit it filled)
 sql/              one-time database setup
@@ -19,23 +20,10 @@ resources/
 
 ## Install
 
-You need a recent FXServer build, MariaDB (or MySQL 8), and game build 3570.
+**[Download the server](https://github.com/LemonnFW/lemon-server/releases/latest/download/lemon-server.zip)**,
+then follow the **[setup guide](SETUP.md)**.
 
-1. **Database.** Edit the password in `sql/00_setup_database.sql`, then run, in order:
-   1. `sql/00_setup_database.sql` as root.
-   2. `resources/[core]/lemon_core/sql/lemon_core.sql`, imported into the `lemon` database.
-   3. `sql/01_core_tables.sql`.
-
-   The Lemon scripts create their own tables on first start.
-2. **Secrets.** Fill in `secrets.cfg`: your licence key from portal.cfx.re and the MySQL connection
-   string. Webhooks and Fivemanage tokens are optional. Then keep your filled copy out of git:
-   `git update-index --skip-worktree secrets.cfg`
-3. **Lemon scripts.** Download every `lemon_` script from the Cfx portal into `resources/[lemon]`.
-4. **Owner.** At the bottom of `server.cfg`, uncomment `add_principal identifier.fivem:... group.god`
-   and put in your own FiveM identifier. God can do everything admin can, plus the Economy Desk.
-5. **Start** with OneSync on (`+set onesync on`, or txAdmin → Settings → FXServer) and connect.
-
-Never put a `;` in a comment in `server.cfg` or `secrets.cfg`: FXServer treats it as a new command.
+Join the **[Lemon Discord](https://discord.gg/BWv9KX2jUN)** for help and update news.
 
 ## Licences
 
