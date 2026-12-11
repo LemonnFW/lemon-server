@@ -13,7 +13,7 @@ resources/
 ├─ [cfx]/         mapmanager, spawnmanager, baseevents
 ├─ [core]/        lemon_core, ox_lib, oxmysql, ox_inventory, ox_target, qbx_vehicles, cfxlua-require
 ├─ [standalone]/  pma-voice, bob74_ipl, illenium-appearance, ox_doorlock, rpemotes-reborn
-├─ [assets]/      maps (some you download yourself: see its README)
+├─ [assets]/      maps by other authors, included with permission (credits in its CREDITS.md)
 └─ [lemon]/       the Lemon scripts from the Cfx portal (empty here)
 ```
 
@@ -31,10 +31,9 @@ You need a recent FXServer build, MariaDB (or MySQL 8), and game build 3570.
    string. Webhooks and Fivemanage tokens are optional. Then keep your filled copy out of git:
    `git update-index --skip-worktree secrets.cfg`
 3. **Lemon scripts.** Download every `lemon_` script from the Cfx portal into `resources/[lemon]`.
-4. **Maps.** Add the one map listed in `resources/[assets]/README.md` (the others are included).
-5. **Owner.** At the bottom of `server.cfg`, uncomment `add_principal identifier.fivem:... group.god`
+4. **Owner.** At the bottom of `server.cfg`, uncomment `add_principal identifier.fivem:... group.god`
    and put in your own FiveM identifier. God can do everything admin can, plus the Economy Desk.
-6. **Start** with OneSync on (`+set onesync on`, or txAdmin → Settings → FXServer) and connect.
+5. **Start** with OneSync on (`+set onesync on`, or txAdmin → Settings → FXServer) and connect.
 
 Never put a `;` in a comment in `server.cfg` or `secrets.cfg`: FXServer treats it as a new command.
 

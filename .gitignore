@@ -6,6 +6,3 @@ txData/
 # The Lemon scripts (escrowed, from the Cfx portal) are not part of this repo
 resources/[lemon]/*
 !resources/[lemon]/README.md
-
-# Maps you download yourself
-resources/[assets]/vw_upna/
