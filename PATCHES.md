@@ -144,6 +144,8 @@ Source: the user's redesign of upstream 5.6.1, installed from `illenium-appearan
 | `web/dist/index.html`, `web/dist/fonts/` (new), `fxmanifest.lua` (`files`) | Links `fonts/lemon-fonts.css` (Geist, Chakra Petch, bundled) | Fonts for the two palettes, without rebuilding the editor |
 | `shared/config.lua` | `Config.UseTarget = true` | Stores use ox_target and shop peds instead of `[E]` prompts |
 | `shared/config.lua` | `Config.HideRadar = true` | Minimap hidden while editing |
+| `game/util.lua` (`setPlayerModel`) | `[LEMON PATCH]` Skips `SetPlayerModel` when the ped already has that model | Leaving a store re-applies the appearance; a new ped made inside an interior (tattoo parlour, barber) fell through the floor and died |
+| `game/customization.lua` (`exitPlayerCustomization`) | `[LEMON PATCH]` For 5 s after leaving a store, a ped that drops 2 m below where it stood is put back | Backstop for the same fall |
 
 Tables are created by `lemon_multichar/sql/0002_illenium_appearance.sql`, so there's nothing to import by hand.
 

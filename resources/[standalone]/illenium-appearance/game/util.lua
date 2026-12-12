@@ -188,12 +188,16 @@ local function setPlayerModel(model)
     if type(model) == "string" then model = joaat(model) end
 
     if IsModelInCdimage(model) then
-        RequestModel(model)
-        while not HasModelLoaded(model) do Wait(0) end
+        -- [LEMON PATCH] Same model: keep the ped. SetPlayerModel makes a brand-new ped, and a
+        -- new ped inside an interior (tattoo parlour, barber) falls through the floor and dies.
+        if GetEntityModel(PlayerPedId()) ~= model then
+            RequestModel(model)
+            while not HasModelLoaded(model) do Wait(0) end
 
-        SetPlayerModel(cache.playerId, model)
-        Wait(150)
-        SetModelAsNoLongerNeeded(model)
+            SetPlayerModel(cache.playerId, model)
+            Wait(150)
+            SetModelAsNoLongerNeeded(model)
+        end
 
         if isPedFreemodeModel(cache.ped) then
             SetPedDefaultComponentVariation(cache.ped)

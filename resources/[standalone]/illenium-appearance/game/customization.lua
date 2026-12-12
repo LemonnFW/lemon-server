@@ -563,7 +563,29 @@ function client.startPlayerCustomization(cb, conf)
     }))
 end
 
+-- [LEMON PATCH] For a few seconds after leaving a store: if the ped drops through the floor,
+-- put it back where it stood.
+local function catchFall(coords)
+    if not coords then return end
+    CreateThread(function()
+        local untilAt = GetGameTimer() + 5000
+        while GetGameTimer() < untilAt do
+            local ped = PlayerPedId()
+            if GetEntityCoords(ped).z < coords.z - 2.0 then
+                SetEntityInvincible(ped, true)
+                SetEntityCoordsNoOffset(ped, coords.x, coords.y, coords.z, false, false, false)
+                SetEntityVelocity(ped, 0.0, 0.0, 0.0)
+                Wait(1000)
+                SetEntityInvincible(ped, false)
+                return
+            end
+            Wait(50)
+        end
+    end)
+end
+
 function client.exitPlayerCustomization(appearance)
+    catchFall(playerCoords)
     RenderScriptCams(false, false, 0, true, true)
     DestroyCam(cameraHandle, false)
     SetNuiFocus(false, false)
