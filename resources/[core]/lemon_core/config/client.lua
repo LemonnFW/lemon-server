@@ -107,7 +107,7 @@ return {
     },
 
     setVehicleProperties = {
-        timeout = 1000, -- Timeout in milliseconds when attempting to set vehicle properties
+        timeout = 4000, -- Timeout in milliseconds when attempting to set vehicle properties ([LEMON] was 1000: too short over real ping)
         waitInterval = 50, -- Wait time in milliseconds between property set attempts
     },
 

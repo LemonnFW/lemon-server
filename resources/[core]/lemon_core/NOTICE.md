@@ -12,6 +12,7 @@ lemon_core is based on **qbx_core 1.24.1** by the Qbox Project (https://github.c
   - The internal state table was renamed.
   - The startup message no longer downloads upstream service messages.
   - Lemon's own release line starts at 2.0.0.
+- **2026-12-13:** vehicles get 4 seconds (was 1) to take their plate and properties when spawned (`modules/lib.lua`, `config/client.lua`).
 - Other fixes and features are listed in the Lemon repository's history.
 
 ## Third-party code inside

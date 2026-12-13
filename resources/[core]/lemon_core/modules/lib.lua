@@ -379,7 +379,7 @@ if isServer then
                             plateMatched = true
                             Wait(100)
                         end
-                    end, 'Failed to set vehicle properties within 1 second', 1000)
+                    end, 'Failed to set vehicle properties within 4 seconds', 4000) -- [LEMON] was 1 s: too short on a remote server, so job cars were deleted and respawned over and over
                 end)
                 if success then
                     break
