@@ -10,7 +10,7 @@ version '2.0.0'
 
 -- The base server's version (the lemon-server download: [core], [standalone], server.cfg, sql). lemon_bridge
 -- compares it with the latest base and says in the console when there's a newer one. Notes: your dashboard.
-lemon_base '1.0.2'
+lemon_base '1.0.3'
 
 ox_lib 'locale'
 
