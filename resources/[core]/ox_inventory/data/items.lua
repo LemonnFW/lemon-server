@@ -711,6 +711,15 @@ return {
 		client = { image = 'aed.svg' },
 	},
 
+	-- [LEMON PATCH] lemon_crime: flashed into a VPN dongle on Lester's computer (El Burro Heights)
+	['usb_blank'] = {
+		label = 'Blank USB stick',
+		weight = 30,
+		stack = true,
+		description = 'Eight gigabytes of nothing, still in the shrink wrap.',
+		client = { image = 'usb_blank.svg' },
+	},
+
 	['vpn'] = {
 		label = 'VPN dongle',
 		weight = 40,
@@ -1009,6 +1018,7 @@ return {
 		stack = true,
 		close = true,
 		description = 'Rolled.',
+		client = { export = 'lemon_drugs.useDrug' },
 	},
 	['rolling_papers'] = {
 		label = 'Rolling papers',
@@ -1113,6 +1123,7 @@ return {
 		stack = false,
 		close = true,
 		description = 'Real tablets, filled at a pharmacy.',
+		client = { export = 'lemon_drugs.useDrug' },
 	},
 	['pills_bag'] = {
 		label = 'Bag of pills',
@@ -1120,6 +1131,7 @@ return {
 		stack = false,
 		close = true,
 		description = 'Ten pressed pills with a mark on them.',
+		client = { export = 'lemon_drugs.useDrug' },
 	},
 	['pill_box'] = {
 		label = 'Box of pills',
@@ -1207,6 +1219,7 @@ return {
 		stack = false,
 		close = true,
 		description = 'Glass shards in a baggie, your brand on it.',
+		client = { export = 'lemon_drugs.useDrug' },
 	},
 	['coke_brick'] = {
 		label = 'Brick of cocaine',
@@ -1228,6 +1241,7 @@ return {
 		stack = false,
 		close = true,
 		description = 'A folded baggie, your brand on it.',
+		client = { export = 'lemon_drugs.useDrug' },
 	},
 	['coke_table'] = {
 		label = 'Coke table',
