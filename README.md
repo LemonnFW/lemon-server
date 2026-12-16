@@ -1,6 +1,6 @@
 # Lemon server
 
-The base server for the **Lemon** roleplay framework: `server.cfg`, a blank `secrets.cfg`, the database
+The base server for **Lemon**, the plug-and-play custom FiveM roleplay server: `server.cfg`, a blank `secrets.cfg`, the database
 setup, and every resource Lemon runs on. The Lemon scripts themselves are not in this repo: you get them
 from the Cfx portal with your subscription and put them in `resources/[lemon]`.
 
