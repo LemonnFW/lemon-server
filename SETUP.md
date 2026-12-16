@@ -16,8 +16,9 @@ From nothing to a running city. Allow about half an hour.
 
 ## 1. Get the base server
 
-Download [lemon-server.zip](https://github.com/LemonnFW/lemon-server/releases/latest/download/lemon-server.zip)
-and extract it somewhere with a short path, such as `C:\FXServer\`. You get a `lemon-server` folder with
+Download [the base server](https://github.com/LemonnFW/lemon-server/archive/refs/heads/main.zip)
+and extract it somewhere with a short path, such as `C:\FXServer\`. You get a `lemon-server-main` folder:
+rename it to `lemon-server`. It has
 `server.cfg`, `secrets.cfg`, `sql/` and `resources/`. Put the FXServer build in a folder of its own,
 for example `C:\FXServer\artifacts\`.
 
@@ -115,6 +116,11 @@ wage and fee can be changed while the server runs.
 
 - Lemon script updates appear in your granted assets. Replace the script's folder with the new one.
 - Replacing a folder also replaces its `config.lua`, so copy your changes somewhere first.
+- After a restart, the server console has one line for each script (and for this base server) that has a newer
+  version: whether its config changed and whether you need to do something. What changed and the exact steps
+  are on your dashboard (lemon-framework.netlify.app/account, Updates).
+- **Base server updates:** download the base server again and copy over only the files the dashboard names
+  (your own `server.cfg`, `secrets.cfg` and changes stay yours).
 
 ## If something goes wrong
 

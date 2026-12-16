@@ -20,7 +20,7 @@ resources/
 
 ## Install
 
-**[Download the server](https://github.com/LemonnFW/lemon-server/releases/latest/download/lemon-server.zip)**,
+**[Download the server](https://github.com/LemonnFW/lemon-server/archive/refs/heads/main.zip)**,
 then follow the **[setup guide](SETUP.md)**.
 
 Join the **[Lemon Discord](https://discord.gg/BWv9KX2jUN)** for help and update news.
